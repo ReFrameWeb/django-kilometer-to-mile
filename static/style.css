@@ -1,0 +1,94 @@
+body {
+  margin: 0;
+  box-sizing: border-box;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+input {
+  width: 700px;
+  height: 50px;
+  font-size: 30px;
+  outline: none;
+  padding: 5px;
+  border: 5px solid #0202b8;
+  color: #0202b8;
+  border-radius: 10px;
+  font-weight: bold;
+  box-shadow: 0 0 0px 0 #02025f;
+  animation: shwoing 10s;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+button {
+    height: 50px;
+    width: 150px;
+    font-family: "Century Gothic";
+    font-weight: normal;
+    font-size: 30px;
+    background: yellow;
+    border: 1px solid blue;
+    margin-top: 50px;
+    animation: color 10s infinite steps(100);
+    cursor: pointer;
+    outline: none;
+}
+
+a {
+    text-decoration: none;
+}
+
+@keyframes text_color {
+    0% {
+        filter: hue-rotate(0deg);
+    }
+    25% {
+        filter: hue-rotate(1000deg);
+    }
+    50% {
+        filter: hue-rotate(300deg);
+    }
+    100% {
+        filter: hue-rotate(4000deg);
+    }
+}
+
+
+@keyframes color {
+    0% {
+        filter: hue-rotate(0deg);
+    }
+    25% {
+        filter: hue-rotate(1000deg);
+    }
+    50% {
+        filter: hue-rotate(300deg);
+    }
+    100% {
+        filter: hue-rotate(4000deg);
+    }
+}
+
+@keyframes shwoing {
+    0% {
+        box-shadow: 0 0 0px 0 #02025f;
+    }
+    100% {
+        box-shadow: 0 0 20px 0 #02025f;
+    }
+}
+
+h1 {
+    font-family: "Century Gothic";
+    color: #02025f;
+    animation: color 20s infinite steps(100);
+
+}
